@@ -1,0 +1,215 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=League+Spartan:wght@100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+body {
+  background-color: hsl(177, 32%, 89%);
+  font-family: "Noto Sans";
+}
+main {
+  padding: 20px;
+}
+.heading {
+  padding: 10px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  font-weight: 800;
+  color: black;
+  font-size: 30px;
+  justify-content: space-between;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+.moon {
+  background-color: hsl(0, 7%, 89%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 50px;
+  border-radius: 10px;
+}
+.moon > img {
+  height: 30px;
+  width: 30px;
+}
+.main-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+.midal-heding {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 10px 0px 10px;
+}
+.midal-heding > div {
+  height: 25px;
+  width: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 40px;
+  margin-right: 15px;
+  margin-bottom: 25px;
+}
+.devlens {
+  background-color: white;
+  padding: 15px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.devlens-sub {
+  display: flex;
+  padding-left: 10px;
+}
+.devlens-heding {
+  padding-left: 20px;
+  padding-bottom: 17px;
+  font-size: 17px;
+  font-weight: 500;
+  color: hsl(226, 11%, 37%);
+}
+.devlens-sub > img {
+  height: 65px;
+}
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 1px;
+  bottom: 2px;
+  background-color: white;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #2196f3;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196f3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+  
+}
+.buttom{
+    display: flex;
+    justify-content: space-between;
+  }
+  button{
+    padding: 10px;
+    border: -50px solid black;
+    border-radius: 80px;
+    background-color: white;
+  }
+
+@media screen and (min-width: 500px) {
+  * {
+    padding: 0px;
+    margin: 0px;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .heading {
+    width: 100%;
+    height: 50%;
+    font-size: 50px;
+  }
+  .main-contenar {
+    display: grid;
+    grid-template-columns: 450px 450px 450px;
+    grid-gap: 20px;
+    grid-auto-rows: 250px;
+  }
+
+  .main-heading-contenar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+  }
+  .main-heading {
+    font-size: 22px;
+  }
+  .devlens-sub > img {
+    height: 25%;
+    width: 25%;
+  }
+  .devlens-heding {
+    font-size: 23px;
+    margin-bottom: 20px;
+  }
+  .devlens {
+    justify-content: space-between;
+    position: relative;
+  }
+  .devlens-heding > h3 {
+    color: black;
+    margin-bottom: 5px;
+  }
+  .buttom{
+    display: flex;
+    position:absolute;
+    bottom: 34px;
+    right: 25px;
+    justify-content: space-between;
+  }
+  button{
+    position:absolute;
+    left: -344px;
+    bottom: 1px;
+  }
+}
